@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: 68ab2dfe586ec2b4e8bcd47a95812659
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DM_Base.bmp
+    second: {fileID: 2100000, guid: 993441de7307dc94ea1f15476e9039ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DM_Face.bmp
+    second: {fileID: 2100000, guid: 1462873f41265f64583e8cb03856e706, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'gordon.qc_skeleton|2handshoot' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|aim_2_blend01' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms and
+      has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|aim_2_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_bow_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_bow_blend02' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_crowbar_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_crowbar_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_egon_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_egon_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_gauss_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_gauss_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_hive_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_hive_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_mp5_blend02' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_onehanded_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_python_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_rpg_blend01' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_rpg_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_shotgun_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_shotgun_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_squeak_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_aim_squeak_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_aim_trip_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_idle'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_bow_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_bow_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_crowbar_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_crowbar_blend02' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_egon_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_egon_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_gauss_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_gauss_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_hive_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_hive_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_mp5_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_onehanded_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_onehanded_blend02' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_python_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_python_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_rpg_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_shotgun_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_shotgun_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_squeak_blend01' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|crouch_shoot_squeak_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_trip_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|crouch_shoot_trip_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|die_backwards' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms and
+      has rotation animation that will be discarded.\n\t'Bip01 Neck' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'Dummy08'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Bip01
+      L Arm' has translation animation that will be discarded.\n\t'Bip01 R Arm' has
+      translation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|die_backwards1'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\t'Bip01 Neck' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'Dummy08' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\t'Bip01 L Arm' has translation
+      animation that will be discarded.\n\t'Bip01 R Arm' has translation animation
+      that will be discarded.\n\nClip 'gordon.qc_skeleton|die_forwards' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\t'Bip01
+      Neck' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\t'Bip01 L Arm' has translation animation that will be discarded.\n\t'Bip01
+      R Arm' has translation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|die_spin'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|gutshot' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|headshot'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\t'Bip01 Neck' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'Bip01 L Arm' has translation animation
+      that will be discarded.\n\t'Bip01 R Arm' has translation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|idle' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|jump'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\t'Dummy08' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\nClip 'gordon.qc_skeleton|long_jump' has
+      import animation warnings that might lower retargeting quality:\nNote: Activate
+      translation DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\t'Dummy08'
+      is inbetween humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_aim_bow_blend01' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_bow_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_egon_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_aim_egon_blend02' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_gauss_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_gauss_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_aim_hive_blend02' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_mp5_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_mp5_blend02' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_aim_rpg_blend01' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_rpg_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_shotgun_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_aim_shotgun_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_squeak_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_aim_trip_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_bow_blend01' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_bow_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_crowbar_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_crowbar_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_egon_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_egon_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_gauss_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_gauss_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_mp5_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_mp5_blend02' has import animation warnings that
+      might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_onehanded_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_python_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_python_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_rpg_blend01'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_rpg_blend02' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_shotgun_blend01' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_shotgun_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|ref_shoot_squeak_blend01' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|ref_shoot_squeak_blend02' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|run2'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|shoot_1_blend01' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n\nClip
+      'gordon.qc_skeleton|shoot_2_blend01' has import animation warnings that might
+      lower retargeting quality:\nNote: Activate translation DOF on avatar to improve
+      retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms and
+      has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|shoot_2_blend02'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|swim' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween humanoid transforms
+      and has rotation animation that will be discarded.\n\nClip 'gordon.qc_skeleton|treadwater'
+      has import animation warnings that might lower retargeting quality:\nNote:
+      Activate translation DOF on avatar to improve retargeting quality.\n\t'Bip01
+      Spine3' is inbetween humanoid transforms and has rotation animation that will
+      be discarded.\n\t'Bip01 Neck' is inbetween humanoid transforms and has rotation
+      animation that will be discarded.\n\t'Bip01 L Arm' has translation animation
+      that will be discarded.\n\t'Bip01 R Arm' has translation animation that will
+      be discarded.\n\nClip 'gordon.qc_skeleton|walk2handed' has import animation
+      warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Bip01 Spine3' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.01
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Bip01 Pelvis
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Leg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Leg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Leg1
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Leg1
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Foot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Foot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Arm
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Arm
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Arm1
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Arm1
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Arm2
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Arm2
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Hand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Hand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bone07
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bone02
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bone05
+      humanName: Jaw
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger0
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger01
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger02
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger11
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger12
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger0
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger01
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger02
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger11
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger12
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: gordon(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DM_Gordon_Head1
+      parentName: gordon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: gordon.qc_skeleton
+      parentName: gordon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Bip01
+      parentName: gordon.qc_skeleton
+      position: {x: -0.0000235347, y: 0.00007193049, z: 0.00020562248}
+      rotation: {x: -0.000000029802322, y: -0.000000029802322, z: 0.70710635, w: 0.7071073}
+      scale: {x: 0.9999999, y: 0.99999976, z: 1.0000001}
+    - name: Bip01 Pelvis
+      parentName: Bip01
+      position: {x: -0.000042970696, y: 0.000008984278, z: 0.0038103103}
+      rotation: {x: -0.4999997, y: 0.5000003, z: 0.49999958, w: 0.5000004}
+      scale: {x: 1.0000001, y: 1, z: 1.0000006}
+    - name: Bip01 L Leg
+      parentName: Bip01 Pelvis
+      position: {x: 5.1012966e-10, y: 6.948785e-10, z: 0.00037132553}
+      rotation: {x: 0.010751054, y: -0.9998561, z: 0.0011672825, w: 0.013072163}
+      scale: {x: 1.0000007, y: 1.0000005, z: 1.0000002}
+    - name: Bip01 L Leg1
+      parentName: Bip01 L Leg
+      position: {x: -0.0018045717, y: -9.685754e-11, z: 1.937151e-11}
+      rotation: {x: -0.000002438188, y: -0.000035403296, z: 0.060712643, w: 0.99815536}
+      scale: {x: 1.0000005, y: 1.0000002, z: 1.0000004}
+    - name: Bip01 L Foot
+      parentName: Bip01 L Leg1
+      position: {x: -0.0017597595, y: -1.3113022e-10, z: 3.5762785e-11}
+      rotation: {x: -0.001955215, y: -0.01294116, z: -0.049973264, w: 0.99866486}
+      scale: {x: 1.0000004, y: 1.0000006, z: 1.0000002}
+    - name: Bip01 R Leg
+      parentName: Bip01 Pelvis
+      position: {x: -4.9122834e-10, y: -2.9113048e-10, z: -0.00037132547}
+      rotation: {x: 0.01223403, y: -0.99988663, z: -0.001367703, w: -0.008672222}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1.0000001}
+    - name: Bip01 R Leg1
+      parentName: Bip01 R Leg
+      position: {x: -0.0018045723, y: 1.1920929e-11, z: 2.980232e-11}
+      rotation: {x: 0.00000020691365, y: 0.000014466232, z: 0.06372925, w: 0.99796724}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: Bip01 R Foot
+      parentName: Bip01 R Leg1
+      position: {x: -0.0017597593, y: 9.536743e-11, z: -2.3841857e-11}
+      rotation: {x: 0.0019186933, y: 0.008553576, z: -0.05151095, w: 0.998634}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: Bip01 Spine
+      parentName: Bip01 Pelvis
+      position: {x: -0.000129367, y: 0.0000684478, z: -1.0400567e-10}
+      rotation: {x: 0.0000020563602, y: -0.00000047683716, z: 0.057056323, w: -0.998371}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.99999976}
+    - name: Bip01 Spine1
+      parentName: Bip01 Spine
+      position: {x: -0.00053096854, y: -0.00000038340536, z: 4.802132e-13}
+      rotation: {x: -0.000000034181536, y: 0.00000028471257, z: 0.03487659, w: 0.9993917}
+      scale: {x: 1.0000006, y: 1.0000004, z: 1.0000005}
+    - name: Bip01 Spine2
+      parentName: Bip01 Spine1
+      position: {x: -0.00048267902, y: -0.00000045912117, z: -4.470348e-12}
+      rotation: {x: -0.000000078596045, y: 0.00000028811462, z: 0.047949545, w: 0.9988498}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000006}
+    - name: Bip01 Spine3
+      parentName: Bip01 Spine2
+      position: {x: -0.00057927665, y: -0.0000005304016, z: -3.72529e-12}
+      rotation: {x: 0.00000011930861, y: -0.000001564886, z: -0.008716202, w: 0.9999621}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000001}
+    - name: Bip01 Neck
+      parentName: Bip01 Spine3
+      position: {x: -0.00066623196, y: -0.00000014536083, z: -1.04308125e-11}
+      rotation: {x: -0.00000023127394, y: 0.0000014595496, z: -0.2333258, w: 0.97239864}
+      scale: {x: 0.9999998, y: 0.9999996, z: 0.99999976}
+    - name: Bip01 Head
+      parentName: Bip01 Neck
+      position: {x: -0.00020469842, y: -3.3974645e-10, z: -1.490116e-11}
+      rotation: {x: 0.00000009117203, y: 0.000000008978189, z: 0.07880143, w: 0.9968904}
+      scale: {x: 1.0000004, y: 1.0000006, z: 1.0000008}
+    - name: Dummy03
+      parentName: Bip01 Head
+      position: {x: -0.00047781834, y: 0.00039724878, z: -0.000007980308}
+      rotation: {x: -0.0015741569, y: -0.0020897642, z: 0.79859674, w: 0.6018609}
+      scale: {x: 0.9999992, y: 0.9999999, z: 0.99999934}
+    - name: Bone07
+      parentName: Dummy03
+      position: {x: 0.000005855599, y: -0.0000021323535, z: 0.00000042439572}
+      rotation: {x: 0.0026158444, y: 0.00000065320614, z: -0.0000010436493, w: 0.99999666}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: Dummy04
+      parentName: Bip01 Head
+      position: {x: -0.0003013924, y: 0.00039846354, z: -0.0000088975075}
+      rotation: {x: -0.00000016179044, y: -0.00000035710195, z: 0.7985988, w: 0.6018638}
+      scale: {x: 0.99999875, y: 0.9999997, z: 0.9999992}
+    - name: Bone05
+      parentName: Dummy04
+      position: {x: 0.000008418745, y: -0.0000025629463, z: -0.00000010979718}
+      rotation: {x: -0.00000008429391, y: 0.0000001053667, z: 0.00000002980225, w: 1}
+      scale: {x: 1.0000006, y: 1.0000001, z: 1.0000004}
+    - name: Dummy08
+      parentName: Bip01 Head
+      position: {x: -0.00010386263, y: 0.000054804426, z: -0.000014401692}
+      rotation: {x: -0.00000011105707, y: -0.00000028978548, z: 0.7985988, w: 0.6018638}
+      scale: {x: 0.9999988, y: 1, z: 0.9999991}
+    - name: Bone02
+      parentName: Dummy08
+      position: {x: 0.000006400307, y: -0.000002352246, z: 0.0000026160997}
+      rotation: {x: -0.000000084293426, y: 2.5579533e-13, z: -3.9658692e-14, w: 1}
+      scale: {x: 1, y: 1.0000004, z: 0.9999999}
+    - name: Dummy10
+      parentName: Bip01 Head
+      position: {x: -0.00016405998, y: -0.00019687788, z: -0.000009921909}
+      rotation: {x: -0.0000005721561, y: -0.00000011380019, z: 0.7985988, w: 0.6018638}
+      scale: {x: 0.99999917, y: 0.9999997, z: 0.9999998}
+    - name: Bone13
+      parentName: Dummy10
+      position: {x: -0.0000055572737, y: -0.0000028910076, z: 1.2394775e-11}
+      rotation: {x: 0.000000052683685, y: -0.000000474152, z: -0.000000029802518, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999998}
+    - name: Bip01 L Arm
+      parentName: Bip01 Neck
+      position: {x: 0.00031120237, y: 0.00015172531, z: 0.00043419102}
+      rotation: {x: -0.6154515, y: -0.14793594, z: 0.75272757, w: -0.18093}
+      scale: {x: 1.0000001, y: 0.9999996, z: 1.0000002}
+    - name: Bip01 L Arm1
+      parentName: Bip01 L Arm
+      position: {x: -0.0004827231, y: 1.1920929e-11, z: -1.7881393e-11}
+      rotation: {x: 0.017308863, y: 0.09277116, z: -0.0018170394, w: 0.99553543}
+      scale: {x: 0.9999998, y: 0.99999976, z: 1.0000001}
+    - name: Bip01 L Arm2
+      parentName: Bip01 L Arm1
+      position: {x: -0.0011139764, y: -2.3841857e-11, z: 4.7683715e-11}
+      rotation: {x: 0.0004354172, y: -0.004357812, z: -0.038511325, w: -0.9992486}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000001}
+    - name: Bip01 L Hand
+      parentName: Bip01 L Arm2
+      position: {x: -0.0010314595, y: 7.152557e-11, z: 3.4570694e-10}
+      rotation: {x: -0.70639735, y: -0.024657259, z: 0.024673719, w: 0.7069555}
+      scale: {x: 1.0000006, y: 1.0000004, z: 1.0000002}
+    - name: Bip01 L Finger0
+      parentName: Bip01 L Hand
+      position: {x: -0.00016467377, y: 0.000044954806, z: -0.00017022411}
+      rotation: {x: 0.033578634, y: -0.06149809, z: 0.01908517, w: 0.9973597}
+      scale: {x: 1.0000002, y: 0.9999997, z: 0.99999994}
+    - name: Bip01 L Finger01
+      parentName: Bip01 L Finger0
+      position: {x: -0.00009283121, y: -3.285706e-10, z: -2.4735927e-10}
+      rotation: {x: 0.00000043213353, y: 0.00000008940694, z: -0.00000008568165, w: 1}
+      scale: {x: 1.0000005, y: 0.9999999, z: 1.0000005}
+    - name: Bip01 L Finger02
+      parentName: Bip01 L Finger01
+      position: {x: -0.000092830975, y: -5.2154062e-12, z: 1.5497208e-10}
+      rotation: {x: -0.000000029802283, y: -0.0000001788139, z: -0.000000083818925, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000007}
+    - name: Bip01 L Finger1
+      parentName: Bip01 L Hand
+      position: {x: -0.0002975834, y: -0.000038630627, z: -0.0000044139742}
+      rotation: {x: -0.00039631125, y: 0.021800004, z: -0.0000056442805, w: 0.9997623}
+      scale: {x: 0.9999999, y: 0.9999998, z: 1.0000001}
+    - name: Bip01 L Finger11
+      parentName: Bip01 L Finger1
+      position: {x: -0.00014388852, y: 1.2516975e-10, z: -1.1920928e-10}
+      rotation: {x: -0.00000013195668, y: 0.0000007860358, z: -0.035710875, w: 0.9993622}
+      scale: {x: 1, y: 0.99999994, z: 1.0000002}
+    - name: Bip01 L Finger12
+      parentName: Bip01 L Finger11
+      position: {x: -0.00014853038, y: 7.152557e-11, z: -8.34465e-11}
+      rotation: {x: 0.00000004181725, y: 0.0000026770583, z: -0.05231287, w: 0.9986308}
+      scale: {x: 1.0000002, y: 1.000001, z: 1.0000013}
+    - name: Bip01 R Arm
+      parentName: Bip01 Neck
+      position: {x: 0.00028698987, y: 0.00013996616, z: -0.0004140396}
+      rotation: {x: 0.6154512, y: 0.14793457, z: 0.75272787, w: -0.18093112}
+      scale: {x: 0.99999946, y: 1.0000006, z: 1.0000004}
+    - name: Bip01 R Arm1
+      parentName: Bip01 R Arm
+      position: {x: -0.00049720483, y: -2.3841857e-11, z: 2.1085142e-10}
+      rotation: {x: -0.017376956, y: -0.092988245, z: -0.001905239, w: 0.99551374}
+      scale: {x: 1.0000012, y: 1.0000004, z: 1.0000013}
+    - name: Bip01 R Arm2
+      parentName: Bip01 R Arm1
+      position: {x: -0.001158535, y: 3.091991e-11, z: 1.937151e-11}
+      rotation: {x: 0.00042266757, y: -0.004223375, z: 0.038515806, w: 0.99924904}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000001}
+    - name: Bip01 R Hand
+      parentName: Bip01 R Arm2
+      position: {x: -0.0010127056, y: -1.8849969e-10, z: 2.3841857e-11}
+      rotation: {x: 0.7063082, y: 0.024654089, z: 0.024672404, w: 0.7070447}
+      scale: {x: 1.000001, y: 1.0000007, z: 0.9999999}
+    - name: Bip01 R Finger0
+      parentName: Bip01 R Hand
+      position: {x: -0.00015336744, y: 0.000010971655, z: 0.00016644916}
+      rotation: {x: -0.054602284, y: 0.048855767, z: 0.025764972, w: 0.99697936}
+      scale: {x: 0.99999946, y: 1.0000005, z: 0.9999991}
+    - name: Bip01 R Finger01
+      parentName: Bip01 R Finger0
+      position: {x: -0.0000928315, y: -2.6226044e-10, z: 1.8179416e-10}
+      rotation: {x: 0.00000076740963, y: -0.000000029802315, z: 0.00000018998976, w: 1}
+      scale: {x: 1.0000001, y: 1.0000006, z: 1.0000006}
+    - name: Bip01 R Finger02
+      parentName: Bip01 R Finger01
+      position: {x: -0.00009283176, y: -1.1920929e-11, z: -1.6093253e-10}
+      rotation: {x: 0.00000011920926, y: 0.00000013411037, z: -0.00000005215416, w: 1}
+      scale: {x: 1.0000001, y: 0.9999998, z: 0.99999964}
+    - name: Bip01 R Finger1
+      parentName: Bip01 R Hand
+      position: {x: -0.00026837538, y: -0.000042733795, z: 0.000004420644}
+      rotation: {x: 0.00052046776, y: -0.021800494, z: -0.0000075921403, w: 0.9997622}
+      scale: {x: 1.0000002, y: 1.0000006, z: 0.99999976}
+    - name: Bip01 R Finger11
+      parentName: Bip01 R Finger1
+      position: {x: -0.00014388809, y: -2.682209e-11, z: -1.4305114e-10}
+      rotation: {x: -0.00000040861764, y: 0.00000019557767, z: -0.035267875, w: 0.99937797}
+      scale: {x: 0.99999976, y: 1.000001, z: 1.0000004}
+    - name: Bip01 R Finger12
+      parentName: Bip01 R Finger11
+      position: {x: -0.00014853067, y: -1.9073486e-10, z: -1.00210305e-10}
+      rotation: {x: -0.0000005579078, y: 0.000000099313844, z: 0.00000011920898, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.99999964}
+    - name: Gordon_Hi-ResDM1
+      parentName: gordon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.01
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
